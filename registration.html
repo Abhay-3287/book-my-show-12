@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - BookMyShow Replica</title>
+    <link rel="stylesheet" href="bookmyshow.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="fkf.html" aria-label="BookMyShow home">
+                <span class="brand-mark">B</span>
+                <span>BookMyShow</span>
+            </a>
+            <nav aria-label="Primary navigation">
+                <ul class="nav-links">
+                    <li><a href="fkf.html">Home</a></li>
+                    <li><a href="fkf.html#movies">Movies</a></li>
+                    <li><a href="fkf.html#events">Events</a></li>
+                    <li><a class="nav-action" href="sign.html">Sign In</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <section class="auth-card wide-auth" aria-labelledby="register-title">
+            <p class="eyebrow">Create profile</p>
+            <h1 id="register-title">Start booking faster today</h1>
+            <p class="auth-intro">Save your details once and enjoy smoother checkout for movies and events.</p>
+
+            <form class="two-column-form" action="#">
+                <div class="field-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                </div>
+                <div class="field-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                </div>
+                <div class="field-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                </div>
+                <div class="field-group">
+                    <label for="password">Create Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create a password" required>
+                </div>
+                <div class="field-group full-field">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+                </div>
+                <button class="full-field" type="submit">Create Account</button>
+            </form>
+
+            <p class="form-links">Already have an account? <a href="sign.html">Sign in</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <p>BookMyShow Replica - Entertainment for everyone</p>
+        </div>
+    </footer>
+</body>
+</html>

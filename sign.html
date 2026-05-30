@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - BookMyShow Replica</title>
+    <link rel="stylesheet" href="bookmyshow.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="fkf.html" aria-label="BookMyShow home">
+                <span class="brand-mark">B</span>
+                <span>BookMyShow</span>
+            </a>
+            <nav aria-label="Primary navigation">
+                <ul class="nav-links">
+                    <li><a href="fkf.html">Home</a></li>
+                    <li><a href="fkf.html#movies">Movies</a></li>
+                    <li><a href="fkf.html#events">Events</a></li>
+                    <li><a class="nav-action" href="registration.html">Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <section class="auth-card" aria-labelledby="signin-title">
+            <p class="eyebrow">Welcome back</p>
+            <h1 id="signin-title">Sign in to manage your bookings</h1>
+            <p class="auth-intro">Access saved seats, quick checkout, recommendations, and current offers.</p>
+
+            <form action="#">
+                <div class="field-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                </div>
+                <div class="field-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit">Sign In</button>
+            </form>
+
+            <p class="form-links">Don't have an account? <a href="registration.html">Create one</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <p>BookMyShow Replica - Entertainment for everyone</p>
+        </div>
+    </footer>
+</body>
+</html>
